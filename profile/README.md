@@ -11,3 +11,9 @@ We build Trace Intelligence tools for reproducible agent trace generation, multi
 - [Product catalogue](https://signalintelligencesystems.com/products/)
 
 Our public examples are intended to support reproducible experiments and integration work. They are separate from our private Failure Knowledge Bank and commercial implementations.
+
+## License
+
+The original organization-profile text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en).
+Attribution: Signal Intelligence Systems Ltd, 2026.
+Company names, trademarks, logos and linked third-party materials are not licensed by this notice.
